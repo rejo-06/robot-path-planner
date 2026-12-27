@@ -82,7 +82,7 @@ robot-path-planner/
 │   ├── simple.txt
 │   ├── maze.txt
 │   ├── complex.txt
-│   └── branching_maze.txt
+│   └── branching.txt
 ├── src/
 │   ├── __init__.py
 │   └── planner.py
